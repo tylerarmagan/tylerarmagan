@@ -49,6 +49,11 @@ Working in an enterprise environment with exposure to:
 
 ## 🚀 Featured Projects
 
+### 💪 [SSH Brute Force Detector](https://github.com/tylerarmagan/ssh-guard)
+A defensive **SSH brute-force detection and automated response system** developed for a CY-367 Network Security course.
+
+`Security Automation` `Python` `Intrusion Detection and Prevention (IDS/IPS)` `Network Security` `Linux System Admin`
+
 ### 🎣 [GoPhish Phishing Simulation Lab](https://github.com/tylerarmagan/gophish-phishing-simulation-lab)
 Built an isolated phishing simulation environment using **GoPhish, DigitalOcean, DNS, and email authentication controls** to study phishing techniques and defensive detection opportunities.
 
