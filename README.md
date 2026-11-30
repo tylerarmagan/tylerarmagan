@@ -10,7 +10,7 @@ I'm especially interested in **Security Engineering, Security Operations, and Cl
 
 ## 👨‍💻 About Me
 
-- 🎓 **B.S. Cybersecurity (Honors)** at Sacred Heart University — Expected May 2028
+- 🎓 **B.S. Cybersecurity (Honors)** at Sacred Heart University - Expected May 2028
 - 🛡️ **Network Operations Intern | Security Operations** at Willkie Farr & Gallagher LLP
 - 💻 **IT Technician** at Sacred Heart University
 - 🌐 **Network Technician** at Sacred Heart University
